@@ -1,0 +1,13 @@
+[package]
+name = "cs9711-cli"
+version = "0.1.0"
+edition = "2021"
+license = "LGPL-2.1-or-later"
+description = "CLI diagnostic, capture, enrollment, and verification tool for Chipsailing CS9711 USB fingerprint readers"
+
+[[bin]]
+name = "cs9711ctl"
+path = "src/main.rs"
+
+[dependencies]
+cs9711-core = { path = "../cs9711-core" }

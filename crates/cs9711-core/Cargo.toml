@@ -1,0 +1,14 @@
+[package]
+name = "cs9711-core"
+version = "0.1.0"
+edition = "2021"
+license = "LGPL-2.1-or-later"
+description = "Pure-Rust driver, protocol implementation, and SIGFM matcher for Chipsailing CS9711 USB fingerprint readers (2541:0236 / 2541:9711)"
+
+[lib]
+name = "cs9711_core"
+crate-type = ["rlib", "staticlib"]
+
+[features]
+default = ["libusb"]
+libusb = []

@@ -1,0 +1,13 @@
+Package: libfprint-2-tod-cs9711
+Version: 0.1.0
+Section: libs
+Priority: optional
+Architecture: amd64
+Depends: libc6, libglib2.0-0t64 | libglib2.0-0, libgusb2, libusb-1.0-0, libfprint-2-tod1 (>= 1:1.94.0)
+Recommends: fprintd, libpam-fprintd
+Maintainer: Renato <renato@localhost>
+Description: Rust libfprint-2-tod1 driver for Chipsailing CS9711 fingerprint readers
+ Provides a native libfprint-2-tod1 plugin and CLI tool (cs9711ctl) written
+ in Rust for Chipsailing CS9711 USB biometric readers (2541:0236 and 2541:9711).
+ Includes a pure-Rust SIGFM (SIFT + geometric consistency) matcher with no
+ OpenCV dependency and without replacing the system libfprint-2-2 package.

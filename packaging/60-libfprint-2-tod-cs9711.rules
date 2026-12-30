@@ -1,0 +1,4 @@
+# Chipsailing CS9711 USB fingerprint readers (2541:0236, 2541:9711)
+# Grant local session access (uaccess + plugdev) and disable autosuspend to prevent timeouts.
+ACTION=="add|change", SUBSYSTEM=="usb", ATTR{idVendor}=="2541", ATTR{idProduct}=="0236", MODE="0660", GROUP="plugdev", TAG+="uaccess", ATTR{power/control}="on"
+ACTION=="add|change", SUBSYSTEM=="usb", ATTR{idVendor}=="2541", ATTR{idProduct}=="9711", MODE="0660", GROUP="plugdev", TAG+="uaccess", ATTR{power/control}="on"
